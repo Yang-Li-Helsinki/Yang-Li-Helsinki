@@ -28,7 +28,7 @@
 - Machine learning & deep learning applied to geoscience  
   人工智能与深度学习在地球科学中的应用  
 - Sea ice modeling  
-  海冰建模与环境模拟  
+  海冰建模  
 
 ---
 
